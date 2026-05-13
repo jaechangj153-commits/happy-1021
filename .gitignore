@@ -1,0 +1,12 @@
+.next/
+node_modules/
+out/
+coverage/
+.DS_Store
+Thumbs.db
+*.log
+
+# 로컬 환경·비밀 (배포 시 Vercel 대시보드에서 설정)
+.env
+.env.local
+.env.*.local
